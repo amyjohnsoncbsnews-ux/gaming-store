@@ -1,4 +1,10 @@
 import type { PromoCodeDef } from '../types/store';
+import heroSetupImg from '../assets/images/nexplay_hero_setup_1797699074527.jpg';
+import gamesImg from '../assets/images/cat_games_showcase_1797699073915.jpg';
+import gamingPcsImg from '../assets/images/cat_gaming_pc_tower_1797699075754.jpg';
+import laptopsImg from '../assets/images/cat_gaming_laptop_1797699075813.jpg';
+import consolesImg from '../assets/images/cat_console_setup_1797699075375.jpg';
+import gamingChairsImg from '../assets/images/cat_gaming_chair_1797699076410.jpg';
 
 export const BUSINESS = {
   name: 'NEXPLAY',
@@ -48,10 +54,10 @@ export const PROMO_CODES: PromoCodeDef[] = [
 ];
 
 export const ASSETS = {
-  heroSetup: '/src/assets/images/nexplay_hero_setup_1797699074527.jpg',
-  games: '/src/assets/images/cat_games_showcase_1797699073915.jpg',
-  gamingPcs: '/src/assets/images/cat_gaming_pc_tower_1797699075754.jpg',
-  laptops: '/src/assets/images/cat_gaming_laptop_1797699075813.jpg',
-  consoles: '/src/assets/images/cat_console_setup_1797699075375.jpg',
-  gamingChairs: '/src/assets/images/cat_gaming_chair_1797699076410.jpg',
+  heroSetup: heroSetupImg,
+  games: gamesImg,
+  gamingPcs: gamingPcsImg,
+  laptops: laptopsImg,
+  consoles: consolesImg,
+  gamingChairs: gamingChairsImg,
 } as const;

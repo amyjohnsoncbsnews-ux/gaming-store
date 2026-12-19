@@ -1,0 +1,6 @@
+{
+  "name": "NEXPLAY",
+  "description": "Your Next Level Starts Here. Shop games, gaming PCs, laptops, gift cards, consoles, and ergonomic gaming chairs at NEXPLAY.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
